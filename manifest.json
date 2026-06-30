@@ -1,0 +1,8 @@
+{
+  "name": "Echo de la San'aa",
+  "short_name": "San'aa",
+  "start_url": "https://sana-assistant--ghomarimohamed5.replit.app/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000"
+}
